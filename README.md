@@ -64,3 +64,12 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+
+## Tests!
+
+ 1. write deploy scripts
+    
+2. write tests 
+local chain
+forked testnet
+forked mainnet    
